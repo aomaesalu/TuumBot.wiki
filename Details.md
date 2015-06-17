@@ -1,0 +1,1 @@
+Intel NUC D54250WYK

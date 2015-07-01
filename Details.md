@@ -9,8 +9,12 @@ http://www.intel.com/content/www/us/en/nuc/nuc-kit-d54250wyk.html
 Software
 
 
-Operating System: Some Linux distro
+Operating System: Debian
 
 OpenCV/CMVision for vision.
 
-HTerm
+HTerm for comport
+
+Package management
+
+Other libraries

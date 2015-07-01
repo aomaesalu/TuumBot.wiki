@@ -11,6 +11,6 @@ Software
 
 Operating System: Some Linux distro
 
-OpenCV for vision.
+OpenCV/CMVision for vision.
 
 HTerm
